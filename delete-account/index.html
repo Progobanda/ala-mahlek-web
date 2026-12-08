@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+ <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow">
+ <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src https://xuvauuqagquaigulgjkg.supabase.co; base-uri 'none'; form-action 'none'; object-src 'none'">
+ <meta name="theme-color" content="#9A4268"><title>حذف الحساب | على مهلِك</title>
+ <link rel="stylesheet" href="./style.css"><script type="module" src="./page.js"></script>
+</head>
+<body>
+ <header><a href="/" class="brand"><img src="../bride-mark.png" width="48" height="55" alt="على مهلِك"><span data-copy="brand">على مهلِك</span></a><button id="language" class="language" type="button" aria-label="Switch to English">English</button></header>
+ <main>
+  <div class="eyebrow" data-copy="account">حسابك</div><h1 id="heading" tabindex="-1" data-copy="title">حذف الحساب</h1>
+  <p class="intro" data-copy="intro">يمكنك حذف حسابك وبياناتك مباشرة. نتحقق من بريد حسابك اولا، ثم تختارين تاكيد الحذف.</p>
+  <section class="card" aria-labelledby="scope-title"><h2 id="scope-title" data-copy="scopeTitle">ما الذي يحذف؟</h2><p data-copy="scope">ملفك الشخصي، المناسبات، المهام، المواعيد، الاختيارات، المصروفات والتقارير المحفوظة في التطبيق. الحذف نهائي ولا يمكن التراجع عنه.</p><p class="subtle" data-copy="copies">النسخ التي سبق تصديرها او مشاركتها خارج التطبيق لا تحذف من اجهزة المستلمين. حذف الحساب لا يطلب استردادا من متجر التطبيقات.</p></section>
+  <section class="card action" aria-labelledby="step-title"><p id="step-count" class="eyebrow">١ / ٣</p><h2 id="step-title" tabindex="-1" data-copy="emailTitle">تحققي من بريد حسابك</h2>
+   <form id="email-form" novalidate><label for="email" data-copy="email">البريد الالكتروني</label><input id="email" name="email" type="email" dir="ltr" autocomplete="email" inputmode="email" maxlength="254" required><button type="submit" class="primary" data-copy="send">ارسال رمز التحقق</button></form>
+   <form id="code-form" hidden novalidate><p data-copy="sent">اذا كان البريد مرتبطا بحساب، سيصلك رمز تحقق. ادخليه هنا.</p><p id="code-email" class="email" dir="ltr"></p><label for="code" data-copy="code">رمز التحقق</label><input id="code" name="code" dir="ltr" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]*" required><button type="submit" class="primary" data-copy="verify">تحقق</button><button type="button" id="resend" class="secondary" data-copy="resend">اعادة ارسال الرمز</button><button type="button" id="edit-email" class="link" data-copy="editEmail">تعديل البريد</button></form>
+   <div id="confirm-panel" hidden><p data-copy="verified">تم التحقق من ملكيتك لهذا الحساب:</p><p id="verified-email" class="email" dir="ltr"></p><label class="check"><input type="checkbox" id="confirmation"><span data-copy="confirmText">افهم ان حذف حسابي وبياناتي نهائي، واريد المتابعة.</span></label><button type="button" id="delete" class="danger" disabled data-copy="delete">حذف حسابي نهائيا</button><button type="button" id="cancel" class="secondary" data-copy="cancel">الغاء الحذف</button></div>
+   <div id="success" hidden><p data-copy="success">تم حذف حسابك وبياناتك من التطبيق.</p><a class="secondary return" href="/" data-copy="return">العودة</a></div>
+   <p id="status" role="status" aria-live="polite"></p><p id="error" role="alert" hidden></p>
+  </section>
+  <p class="privacy-note" data-copy="memory">رمز الدخول يبقى في ذاكرة هذه الصفحة فقط، ولا يحفظ على جهازك. اغلاق الصفحة يلغي هذه الجلسة المحلية.</p>
+ </main>
+ <footer><p data-copy="help">اذا تعذر الحذف، تواصلي معنا من بريد حسابك:</p><a href="mailto:ala-mahlek@progobanda.com" dir="ltr">ala-mahlek@progobanda.com</a><a href="../privacy/" data-copy="privacy">سياسة الخصوصية</a></footer>
+ <noscript>تحتاج هذه الصفحة تشغيل JavaScript. للمساعدة: ala-mahlek@progobanda.com</noscript>
+</body></html>
