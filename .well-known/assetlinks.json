@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.progobanda.alamahlak",
+      "sha256_cert_fingerprints": [
+        "0B:D3:A1:46:D4:F0:43:B2:F3:8C:6B:9F:8A:77:F0:28:E8:7B:ED:28:DF:30:5B:E5:E6:9F:18:1C:D8:FC:68:F3"
+      ]
+    }
+  }
+]
